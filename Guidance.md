@@ -14,3 +14,9 @@ https://arxiv.org/abs/1812.06110
 
 Deep Racer:
 https://medium.com/ai%C2%B3-theory-practice-business/interested-in-performing-end-to-end-rl-learning-and-experimentation-you-need-deepracer-d088088ca314
+
+### December 7
+
+Ok, we need to settle on something and get back to work:
+
+* TF-Agents (https://github.com/tensorflow/agents)
